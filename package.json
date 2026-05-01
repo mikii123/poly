@@ -1,0 +1,13 @@
+{
+  "name": "com.lelware.poly",
+  "version": "1.0.0",
+  "displayName": "Poly",
+  "description": "A lightweight serialization toolkit for Unity, including a polymorphic JSON serializer that handles abstract types and interface fields where Unity's built-in serializer falls short.",
+  "unity": "2019.1",
+  "author": {
+    "name": "Mikolaj Bystrzynski",
+    "email": "mikolajbystrzynski@gmail.com"
+  },
+  "dependencies": {
+  }
+}
